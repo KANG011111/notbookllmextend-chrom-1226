@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "NotebookLLM Note Converter",
+  "version": "1.0",
+  "description": "Automatically converts all notes to sources in NotebookLLM.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Convert All Notes"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://notebookllm.google.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 240px;
+      padding: 15px;
+      font-family: 'Roboto', Arial, sans-serif;
+      background-color: #f8f9fa;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+      font-size: 13px;
+      transition: background-color 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    #convertBtn {
+      background-color: #1a73e8;
+      /* Google Blue */
+    }
+
+    #convertBtn:hover {
+      background-color: #1557b0;
+    }
+
+    #deleteNotesBtn {
+      background-color: #d93025;
+      /* Google Red */
+    }
+
+    #deleteNotesBtn:hover {
+      background-color: #b0201f;
+    }
+
+    #deleteBothBtn {
+      background-color: #c5221f;
+      /* Darker Red */
+      border: 1px solid #b0201f;
+    }
+
+    #deleteBothBtn:hover {
+      background-color: #a50e0e;
+    }
+
+    .status {
+      padding: 8px;
+      font-size: 12px;
+      color: #3c4043;
+      background: #e8eaed;
+      border-radius: 4px;
+      min-height: 20px;
+      word-break: break-all;
+      line-height: 1.4;
+    }
+
+    .divider {
+      height: 1px;
+      background-color: #dadce0;
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <button id="convertBtn">
+    <span>📄</span> Convert All (轉為來源)
+  </button>
+
+  <div class="divider"></div>
+
+  <button id="deleteNotesBtn">
+    <span>🗑️</span> Delete Notes (清空記事)
+  </button>
+
+  <button id="deleteBothBtn">
+    <span>☠️</span> Delete Notes + Checked<br>(清空記事 + 選取來源)
+  </button>
+
+  <div class="divider"></div>
+
+  <button id="saveChatBtn" style="background-color: #0f9d58;">
+    <span>💾</span> Save Chat to Notes<br>(儲存對話至記事)
+  </button>
+
+  <div id="status" class="status">Ready</div>
+  <script src="popup.js"></script>
+</body>
+
+</html>
